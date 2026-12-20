@@ -58,3 +58,19 @@ plt.title("Student Performance Analysis")
 plt.xlabel("Students")
 plt.ylabel("Average Marks")
 plt.show()
+# Create Pie Chart
+
+subject_avg = df[subjects].mean()
+
+plt.figure(figsize=(7, 7))
+
+plt.pie(
+    subject_avg,
+    labels=subjects,
+    autopct='%1.1f%%',
+    startangle=90
+)
+
+plt.title("Subject-wise Performance Distribution")
+
+plt.show()
