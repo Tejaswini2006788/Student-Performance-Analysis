@@ -121,3 +121,19 @@ df['Grade'] = df['Average'].apply(calculate_grade)
 
 print("\nSTUDENT GRADE ANALYSIS")
 print(df[['Name', 'Average', 'Grade']])
+# Grade Distribution Chart
+
+grade_count = df['Grade'].value_counts()
+
+plt.figure(figsize=(7, 7))
+
+plt.pie(
+    grade_count,
+    labels=grade_count.index,
+    autopct='%1.1f%%',
+    startangle=90
+)
+
+plt.title("Student Grade Distribution")
+
+plt.show()
