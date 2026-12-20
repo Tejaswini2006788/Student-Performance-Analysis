@@ -42,6 +42,15 @@ print("Pass Percentage:", pass_percentage, "%")
 # Subject-wise average
 print("Subject Average:")
 print(df[subjects].mean())
+# Highest and Lowest Performing Subject
+
+subject_avg = df[subjects].mean()
+
+print("\nBEST PERFORMING SUBJECT:")
+print(subject_avg.idxmax())
+
+print("\nLOWEST PERFORMING SUBJECT:")
+print(subject_avg.idxmin())
 
 # Create bar chart
 plt.bar(df['Name'], df['Average'])
