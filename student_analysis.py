@@ -16,6 +16,12 @@ print(df)
 # Highest and lowest average
 print("Highest Average:", df['Average'].max())
 print("Lowest Average:", df['Average'].min())
+# Top 3 Performing Students
+
+top_students = df.nlargest(3, 'Average')
+
+print("\nTOP 3 PERFORMING STUDENTS")
+print(top_students[['Name', 'Average']])
 
 # Subject-wise average
 print("Subject Average:")
