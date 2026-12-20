@@ -74,3 +74,14 @@ plt.pie(
 plt.title("Subject-wise Performance Distribution")
 
 plt.show()
+# Student Performance Ranking
+
+df['Rank'] = df['Average'].rank(
+    ascending=False,
+    method='min'
+)
+
+df = df.sort_values('Rank')
+
+print("\nSTUDENT PERFORMANCE RANKING")
+print(df[['Name', 'Average', 'Rank']])
