@@ -85,3 +85,21 @@ df = df.sort_values('Rank')
 
 print("\nSTUDENT PERFORMANCE RANKING")
 print(df[['Name', 'Average', 'Rank']])
+# Student Grade Analysis
+
+def calculate_grade(average):
+    if average >= 90:
+        return "A Grade"
+    elif average >= 75:
+        return "B Grade"
+    elif average >= 60:
+        return "C Grade"
+    elif average >= 40:
+        return "D Grade"
+    else:
+        return "Fail"
+
+df['Grade'] = df['Average'].apply(calculate_grade)
+
+print("\nSTUDENT GRADE ANALYSIS")
+print(df[['Name', 'Average', 'Grade']])
