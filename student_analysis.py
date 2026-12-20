@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Read CSV dataset
-df = pd.read_csv("student_marks.csv")
+df = pd.read_csv("student marks.csv")
 
 # Calculate average marks
 subjects = ['Python', 'Pandas', 'NumPy']
