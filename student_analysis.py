@@ -22,6 +22,22 @@ top_students = df.nlargest(3, 'Average')
 
 print("\nTOP 3 PERFORMING STUDENTS")
 print(top_students[['Name', 'Average']])
+# Pass Percentage Calculation
+
+pass_marks = 40
+
+df['Result'] = df[subjects].ge(pass_marks).all(axis=1)
+
+total_students = len(df)
+passed_students = df['Result'].sum()
+
+pass_percentage = (passed_students / total_students) * 100
+
+print("\nPASS PERCENTAGE")
+print("Total Students:", total_students)
+print("Passed Students:", passed_students)
+print("Failed Students:", total_students - passed_students)
+print("Pass Percentage:", pass_percentage, "%")
 
 # Subject-wise average
 print("Subject Average:")
